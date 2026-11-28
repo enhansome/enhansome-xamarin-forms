@@ -722,8 +722,8 @@
             "id": 16157746,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:31:33Z",
-            "open_issues": 2366,
+            "last_commit": "2026-11-28T16:25:04Z",
+            "open_issues": 2368,
             "owner": "dotnet",
             "repo": "efcore",
             "stars": 14827,
@@ -757,7 +757,7 @@
             "open_issues": 191,
             "owner": "litedb-org",
             "repo": "LiteDB",
-            "stars": 9495,
+            "stars": 9497,
             "topics": [
               "database",
               "dotnet",
@@ -784,7 +784,7 @@
             "open_issues": 620,
             "owner": "praeclarum",
             "repo": "sqlite-net",
-            "stars": 4452,
+            "stars": 4453,
             "topics": []
           },
           "first_seen": "2026-08-29T01:23:51.023Z"
@@ -801,11 +801,11 @@
             "id": 2896461,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:10:00Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-28T09:08:51Z",
+            "open_issues": 2,
             "owner": "reactiveui",
             "repo": "Akavache",
-            "stars": 2547,
+            "stars": 2548,
             "topics": [
               "akavache",
               "c-sharp",
@@ -1052,7 +1052,7 @@
             "open_issues": 9,
             "owner": "PrismLibrary",
             "repo": "Prism",
-            "stars": 6873,
+            "stars": 6874,
             "topics": [
               "c-sharp",
               "hacktoberfest",
@@ -1082,7 +1082,7 @@
             "open_issues": 193,
             "owner": "MvvmCross",
             "repo": "MvvmCross",
-            "stars": 3920,
+            "stars": 3921,
             "topics": [
               "android",
               "c-sharp",
@@ -4369,10 +4369,10 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T20:25:25Z",
-            "open_issues": 2965,
+            "open_issues": 2966,
             "owner": "Genymobile",
             "repo": "scrcpy",
-            "stars": 155949,
+            "stars": 156017,
             "topics": [
               "android",
               "c",
@@ -4403,7 +4403,7 @@
             "open_issues": 2071,
             "owner": "RicoSuter",
             "repo": "NSwag",
-            "stars": 7371,
+            "stars": 7372,
             "topics": [
               "angular",
               "aspnet",
@@ -5009,7 +5009,7 @@
             "open_issues": 17,
             "owner": "syncfusion",
             "repo": "essential-ui-kit-for-xamarin.forms",
-            "stars": 1027,
+            "stars": 1026,
             "topics": [
               "admin-dashboard",
               "admin-template",
@@ -9692,7 +9692,7 @@
             "id": 198721921,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2019-08-12T19:07:21Z",
+            "last_commit": "2026-11-28T06:02:30Z",
             "open_issues": 0,
             "owner": "memsranga",
             "repo": "Xamarin.Forms.PolygonFrame",
@@ -11769,7 +11769,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:58:15.924Z",
+    "last_updated": "2026-11-28T23:15:30.704Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Xamarin.Forms libraries and resources",
