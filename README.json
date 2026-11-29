@@ -723,10 +723,10 @@
             "language": "C#",
             "license": "MIT",
             "last_commit": "2026-11-28T16:25:04Z",
-            "open_issues": 2368,
+            "open_issues": 2380,
             "owner": "dotnet",
             "repo": "efcore",
-            "stars": 14827,
+            "stars": 14828,
             "topics": [
               "aspnet-product",
               "c-sharp",
@@ -801,7 +801,7 @@
             "id": 2896461,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-28T09:08:51Z",
+            "last_commit": "2026-11-29T23:14:19Z",
             "open_issues": 2,
             "owner": "reactiveui",
             "repo": "Akavache",
@@ -1408,7 +1408,7 @@
             "open_issues": 9,
             "owner": "fabulous-dev",
             "repo": "Fabulous",
-            "stars": 1307,
+            "stars": 1308,
             "topics": [
               "declarative-ui",
               "fabulous",
@@ -1592,7 +1592,7 @@
             "open_issues": 1,
             "owner": "videolan",
             "repo": "libvlcsharp",
-            "stars": 1832,
+            "stars": 1834,
             "topics": [
               "dotnet",
               "libvlc",
@@ -1672,7 +1672,7 @@
             "open_issues": 7,
             "owner": "VincentH-Net",
             "repo": "CSharpForMarkup",
-            "stars": 842,
+            "stars": 843,
             "topics": [
               "csharp",
               "ide-support",
@@ -2948,7 +2948,7 @@
             "open_issues": 6,
             "owner": "TinyStuff",
             "repo": "TinyPubSub",
-            "stars": 25,
+            "stars": 26,
             "topics": [
               "android",
               "dotnet",
@@ -4261,7 +4261,7 @@
             "open_issues": 831,
             "owner": "JamesNK",
             "repo": "Newtonsoft.Json",
-            "stars": 11323,
+            "stars": 11324,
             "topics": [
               "c-sharp",
               "json"
@@ -4372,7 +4372,7 @@
             "open_issues": 2966,
             "owner": "Genymobile",
             "repo": "scrcpy",
-            "stars": 156017,
+            "stars": 156109,
             "topics": [
               "android",
               "c",
@@ -11769,7 +11769,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T23:15:30.704Z",
+    "last_updated": "2026-11-29T23:38:18.582Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Xamarin.Forms libraries and resources",
