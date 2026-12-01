@@ -722,8 +722,8 @@
             "id": 16157746,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:25:04Z",
-            "open_issues": 2380,
+            "last_commit": "2026-12-01T04:07:59Z",
+            "open_issues": 2383,
             "owner": "dotnet",
             "repo": "efcore",
             "stars": 14828,
@@ -757,7 +757,7 @@
             "open_issues": 191,
             "owner": "litedb-org",
             "repo": "LiteDB",
-            "stars": 9497,
+            "stars": 9498,
             "topics": [
               "database",
               "dotnet",
@@ -784,7 +784,7 @@
             "open_issues": 620,
             "owner": "praeclarum",
             "repo": "sqlite-net",
-            "stars": 4453,
+            "stars": 4454,
             "topics": []
           },
           "first_seen": "2026-08-29T01:23:51.023Z"
@@ -801,8 +801,8 @@
             "id": 2896461,
             "language": "C#",
             "license": "MIT",
-            "last_commit": "2026-11-29T23:14:19Z",
-            "open_issues": 2,
+            "last_commit": "2026-12-01T04:57:15Z",
+            "open_issues": 1,
             "owner": "reactiveui",
             "repo": "Akavache",
             "stars": 2548,
@@ -1052,7 +1052,7 @@
             "open_issues": 9,
             "owner": "PrismLibrary",
             "repo": "Prism",
-            "stars": 6874,
+            "stars": 6875,
             "topics": [
               "c-sharp",
               "hacktoberfest",
@@ -1082,7 +1082,7 @@
             "open_issues": 193,
             "owner": "MvvmCross",
             "repo": "MvvmCross",
-            "stars": 3921,
+            "stars": 3920,
             "topics": [
               "android",
               "c-sharp",
@@ -3938,7 +3938,7 @@
             "open_issues": 3,
             "owner": "TheCodeTraveler",
             "repo": "AsyncAwaitBestPractices",
-            "stars": 1855,
+            "stars": 1856,
             "topics": [
               "async",
               "await",
@@ -4261,7 +4261,7 @@
             "open_issues": 831,
             "owner": "JamesNK",
             "repo": "Newtonsoft.Json",
-            "stars": 11324,
+            "stars": 11325,
             "topics": [
               "c-sharp",
               "json"
@@ -4368,21 +4368,22 @@
             "id": 111583593,
             "language": "C",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T20:25:25Z",
-            "open_issues": 2966,
+            "last_commit": "2026-11-30T22:17:06Z",
+            "open_issues": 2965,
             "owner": "Genymobile",
             "repo": "scrcpy",
-            "stars": 156109,
+            "stars": 156237,
             "topics": [
               "android",
               "c",
+              "camera",
               "ffmpeg",
-              "genyteam-system",
               "libav",
               "mirroring",
               "recording",
               "screen",
-              "sdl2"
+              "sdl3",
+              "virtualdisplay"
             ]
           },
           "first_seen": "2026-08-29T01:23:51.023Z"
@@ -4403,7 +4404,7 @@
             "open_issues": 2071,
             "owner": "RicoSuter",
             "repo": "NSwag",
-            "stars": 7372,
+            "stars": 7374,
             "topics": [
               "angular",
               "aspnet",
@@ -5209,7 +5210,7 @@
             "open_issues": 11,
             "owner": "roubachof",
             "repo": "Sharpnado.Tabs",
-            "stars": 579,
+            "stars": 578,
             "topics": [
               "android",
               "badge",
@@ -11769,7 +11770,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:38:18.582Z",
+    "last_updated": "2026-12-01T08:16:25.636Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Xamarin.Forms libraries and resources",
